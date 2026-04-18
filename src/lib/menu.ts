@@ -9,7 +9,7 @@ const menu = [
   },
   {
     name: "Diplomado 2026",
-    href: "/cursos/diplomado-masoterapia/",
+    href: "/cursos/capacitacion-diplomado-intensivo/",
   },
   {
     name: "Contacto",
