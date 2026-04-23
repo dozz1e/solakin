@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="60" viewBox="0 0 200 60">
+  <defs>
+    <linearGradient id="logoGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#ef4444"/>
+      <stop offset="100%" style="stop-color:#b91c1c"/>
+    </linearGradient>
+  </defs>
+  <!-- Building Icon -->
+  <g fill="url(#logoGrad)">
+    <path d="M10 8v44a2 2 0 0 0 2 2h26a2 2 0 0 0 2-2V8z"/>
+    <path d="M16 26h12"/>
+    <path d="M16 32h12"/>
+    <rect x="32" y="8" width="16" height="44" rx="2"/>
+    <rect x="12" y="8" width="6" height="6" rx="1"/>
+    <rect x="22" y="8" width="6" height="6" rx="1"/>
+    <rect x="12" y="18" width="6" height="6" rx="1"/>
+    <rect x="22" y="18" width="6" height="6" rx="1"/>
+    <rect x="12" y="28" width="6" height="6" rx="1"/>
+    <rect x="22" y="28" width="6" height="6" rx="1"/>
+    <rect x="12" y="38" width="6" height="6" rx="1"/>
+    <rect x="22" y="38" width="6" height="6" rx="1"/>
+  </g>
+  <!-- Company Name -->
+  <text x="62" y="38" font-family="Poppins, sans-serif" font-size="20" font-weight="bold" fill="white">
+    Corredora
+    <tspan fill="url(#logoGrad)">Propiedades</tspan>
+  </text>
+</svg>

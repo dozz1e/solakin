@@ -2,29 +2,62 @@
 import Layout from "@layouts/Layout.astro";
 import type { Seo } from "@interfaces/Seo";
 
-import Cabecera from "@components/inicio/CabeceraSlider.astro";
-import Formaciones from "@components/inicio/Formaciones.astro";
-import Faq from "@components/extras/Faq.astro";
-import Contacto from "@components/extras/Contacto.astro";
-import Info from "@components/extras/Info.astro";
-import Profesores from "@components/inicio/Profesores.astro";
-import Inscripcion from "@components/extras/Inscripcion.astro";
+import HeroSection from "@components/home/HeroSection.astro";
+import FeaturedProperties from "@components/home/FeaturedProperties.astro";
+import Services from "@components/home/Services.astro";
+import AboutSection from "@components/home/AboutSection.astro";
+import ContactForm from "@components/home/ContactForm.astro";
 
 const seo: Seo = {
-  title: "Cenakin OTEC Cursos Viña del Mar, Chile",
+  title: "Corredora Propiedades - Encuentra tu hogar ideal",
   description:
-    "Un nuevo método de enseñanza para distintos cursos, con materiales incluidos, docentes kinesiólogos y calidad de servicio Viña del Mar, Chile.",
-  url: "https://cenakin.cl",
-  image: "https://cenakin.cl/images/logo_completo.jpg",
+    "Expertos en bienes raíces con más de 15 años de experiencia. Encuentra la propiedad perfecta para ti y tu familia.",
+  url: "https://corredora.cl",
+  image: "https://corredora.cl/images/og-image.jpg",
 };
+
+// Sample featured properties data
+const featuredProperties = [
+  {
+    id: 1,
+    title: "Casa Amplia en Las Condes",
+    price: 850000000,
+    location: "Las Condes, Santiago",
+    bedrooms: 4,
+    bathrooms: 3,
+    area: 220,
+    image: "https://images.unsplash.com/photo-1564013799919-ab600027164c?w=800&q=80",
+    type: "venta" as const,
+  },
+  {
+    id: 2,
+    title: "Departamento Moderno en Providencia",
+    price: 450000,
+    location: "Providencia, Santiago",
+    bedrooms: 2,
+    bathrooms: 2,
+    area: 75,
+    image: "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=800&q=80",
+    type: "arriendo" as const,
+  },
+  {
+    id: 3,
+    title: "Oficina en Vitacura",
+    price: 1200000000,
+    location: "Vitacura, Santiago",
+    bedrooms: 0,
+    bathrooms: 2,
+    area: 150,
+    image: "https://images.unsplash.com/photo-1497366216548-37526070297c?w=800&q=80",
+    type: "venta" as const,
+  },
+];
 ---
 
 <Layout dataPag={seo}>
-  <Cabecera />
-  <Info />
-  <Formaciones />
-  <Profesores />
-  <Faq />
-  <Contacto />
+  <HeroSection />
+  <FeaturedProperties properties={featuredProperties} />
+  <Services />
+  <AboutSection />
+  <ContactForm />
 </Layout>
-<!-- <Inscripcion /> -->

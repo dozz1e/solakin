@@ -1,0 +1,242 @@
+---
+import Layout from "@layouts/Layout.astro";
+import type { Seo } from "@interfaces/Seo";
+
+const seo: Seo = {
+  title: "Nosotros - Corredora Propiedades",
+  description:
+    "Conoce nuestra historia, valores y el equipo de expertos que nos hace la corredora de propiedades más confiable del mercado.",
+  url: "https://corredora.cl/nosotros/",
+  image: "https://corredora.cl/images/about-og.jpg",
+};
+---
+
+<Layout dataPag={seo}>
+  <div class="py-8 bg-base-100">
+    <div class="container mx-auto px-4">
+      <!-- Page Header -->
+      <div class="text-center mb-16">
+        <h1 class="text-5xl font-bold text-white mb-4">Sobre Nosotros</h1>
+        <p class="text-xl text-gray-400 max-w-3xl mx-auto">
+          Más de 15 años de experiencia transformando sueños en hogares
+        </p>
+      </div>
+
+       <!-- Story Section -->
+       <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center mb-20">
+        <div>
+          <img
+            src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=800&q=80"
+            alt="Nuestro equipo"
+            class="rounded-xl shadow-2xl"
+          />
+        </div>
+        <div>
+          <h2 class="text-3xl font-bold text-white mb-6">
+            Nuestra <span class="text-primary">Historia</span>
+          </h2>
+          <p class="text-gray-300 mb-4 leading-relaxed">
+            Fundada en 2009, Corredora Propiedades nació con la visión de revolucionar
+            el mercado inmobiliario chileno, ofreciendo un servicio transparente,
+            profesional y centrado en las necesidades de nuestros clientes.
+          </p>
+          <p class="text-gray-300 mb-4 leading-relaxed">
+            Lo que comenzó como un pequeño equipo de tres agentes apasionados,
+            se ha convertido en una de las corredoras más reconocidas del país,
+            con más de 1200 propiedades vendidas y una cartera de clientes
+            satisfechos que respalda nuestra trayectoria.
+          </p>
+          <p class="text-gray-300 leading-relaxed">
+            Hoy, seguimos comprometidos con aquellos valores que nos definieron
+            desde el primer día: honestidad, excelencia y un trato cercano que
+            hace que cada cliente se sienta parte de nuestra familia.
+          </p>
+        </div>
+      </div>
+
+      <!-- Values Section -->
+      <div class="mb-20">
+        <div class="text-center mb-12">
+          <h2 class="text-4xl font-bold text-white mb-4">Nuestros Valores</h2>
+          <p class="text-gray-400 max-w-2xl mx-auto">
+            Los principios que guían cada una de nuestras acciones
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div class="card bg-base-200 border border-base-300 shadow-lg">
+            <div class="card-body items-center text-center">
+              <div class="bg-primary/20 p-4 rounded-full mb-4">
+                <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shield-check text-primary"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"/><path d="m9 12 2 2 4-4"/></svg>
+              </div>
+              <h3 class="card-title text-white">Confianza</h3>
+              <p class="text-gray-400 text-center">
+                Cada transacción la realizamos con total transparencia y honestidad, garantizando la seguridad de ambas partes.
+              </p>
+            </div>
+          </div>
+
+          <div class="card bg-base-200 border border-base-300 shadow-lg">
+            <div class="card-body items-center text-center">
+              <div class="bg-primary/20 p-4 rounded-full mb-4">
+                <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-award text-primary"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+              </div>
+              <h3 class="card-title text-white">Excelencia</h3>
+              <p class="text-gray-400 text-center">
+                Nos esforzamos por superar expectativas en cada detalle, desde la primera consulta hasta la entrega de llaves.
+              </p>
+            </div>
+          </div>
+
+          <div class="card bg-base-200 border border-base-300 shadow-lg">
+            <div class="card-body items-center text-center">
+              <div class="bg-primary/20 p-4 rounded-full mb-4">
+                <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-users text-primary"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+              </div>
+              <h3 class="card-title text-white">Compromiso</h3>
+              <p class="text-gray-400 text-center">
+                Tu satisfacción es nuestra prioridad. Trabajamos codo a codo contigo para encontrar la propiedad perfecta.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+       <!-- Team Section -->
+       <div class="mb-20">
+        <div class="text-center mb-12">
+          <h2 class="text-4xl font-bold text-white mb-4">Nuestro Equipo</h2>
+          <p class="text-gray-400 max-w-2xl mx-auto">
+            Profesionales certificados y apasionados por el mercado inmobiliario
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+          <!-- Team Member 1 -->
+          <div class="card bg-base-200 border border-base-300 shadow-lg hover:shadow-xl transition-all">
+            <div class="h-64 overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&q=80"
+                alt="María González"
+                class="w-full h-full object-cover"
+              />
+            </div>
+            <div class="card-body items-center text-center">
+              <h3 class="card-title text-white text-xl">María González</h3>
+              <p class="text-primary">Agente Senior</p>
+              <p class="text-sm text-gray-400">Especialista en propiedades de lujo</p>
+              <div class="flex gap-2 mt-2">
+                <a href="https://wa.me/56912345678" class="btn btn-circle btn-primary btn-sm">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-phone"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Team Member 2 -->
+          <div class="card bg-base-200 border border-base-300 shadow-lg hover:shadow-xl transition-all">
+            <div class="h-64 overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&q=80"
+                alt="Carlos Ruiz"
+                class="w-full h-full object-cover"
+              />
+            </div>
+            <div class="card-body items-center text-center">
+              <h3 class="card-title text-white text-xl">Carlos Ruiz</h3>
+              <p class="text-primary">Agente Inmobiliario</p>
+              <p class="text-sm text-gray-400">Especialista en arriendos</p>
+              <div class="flex gap-2 mt-2">
+                <a href="https://wa.me/56987654321" class="btn btn-circle btn-primary btn-sm">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-phone"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Team Member 3 -->
+          <div class="card bg-base-200 border border-base-300 shadow-lg hover:shadow-xl transition-all">
+            <div class="h-64 overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=400&q=80"
+                alt="Ana Muñoz"
+                class="w-full h-full object-cover"
+              />
+            </div>
+            <div class="card-body items-center text-center">
+              <h3 class="card-title text-white text-xl">Ana Muñoz</h3>
+              <p class="text-primary">Agente Junior</p>
+              <p class="text-sm text-gray-400">Especialista en first-time buyers</p>
+              <div class="flex gap-2 mt-2">
+                <a href="https://wa.me/56998765432" class="btn btn-circle btn-primary btn-sm">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-phone"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Team Member 4 -->
+          <div class="card bg-base-200 border border-base-300 shadow-lg hover:shadow-xl transition-all">
+            <div class="h-64 overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&q=80"
+                alt="Roberto Silva"
+                class="w-full h-full object-cover"
+              />
+            </div>
+            <div class="card-body items-center text-center">
+              <h3 class="card-title text-white text-xl">Roberto Silva</h3>
+              <p class="text-primary">Agente Senior</p>
+              <p class="text-sm text-gray-400">Especialista en inversiones</p>
+              <div class="flex gap-2 mt-2">
+                <a href="https://wa.me/56911112222" class="btn btn-circle btn-primary btn-sm">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-phone"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Stats Section -->
+      <div class="bg-base-200 rounded-xl p-12 border border-base-300 mb-20">
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+          <div class="text-center">
+            <div class="text-5xl font-bold text-primary mb-2">500+</div>
+            <p class="text-gray-400">Propiedades Vendidas</p>
+          </div>
+          <div class="text-center">
+            <div class="text-5xl font-bold text-primary mb-2">+15</div>
+            <p class="text-gray-400">Años de Experiencia</p>
+          </div>
+          <div class="text-center">
+            <div class="text-5xl font-bold text-primary mb-2">98%</div>
+            <p class="text-gray-400">Clientes Satisfechos</p>
+          </div>
+          <div class="text-center">
+            <div class="text-5xl font-bold text-primary mb-2">24/7</div>
+            <p class="text-gray-400">Soporte Constante</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- CTA Section -->
+      <div class="text-center bg-base-200 rounded-xl p-12 border border-base-300">
+        <h2 class="text-3xl font-bold text-white mb-4">
+          ¿Listo para encontrar tu propiedad ideal?
+        </h2>
+        <p class="text-gray-400 mb-8 max-w-2xl mx-auto">
+          Contáctanos hoy mismo y deja que nuestro equipo de expertos te guíe en el proceso.
+        </p>
+        <div class="flex gap-4 justify-center">
+          <a href="/propiedades/" class="btn btn-primary btn-lg">
+            Ver Propiedades
+          </a>
+          <a href="/#contacto" class="btn btn-outline btn-primary btn-lg">
+            Contactar Ahora
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</Layout>

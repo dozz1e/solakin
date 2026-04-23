@@ -1,0 +1,306 @@
+---
+import Layout from "@layouts/Layout.astro";
+import type { Seo } from "@interfaces/Seo";
+
+const seo: Seo = {
+  title: "Propiedad Detalle - Corredora Propiedades",
+  description: "Información completa de la propiedad, incluyendo características, ubicación y datos de contacto.",
+  url: "https://corredora.cl/propiedades/detalle",
+  image: "https://corredora.cl/images/property-og.jpg",
+};
+---
+
+<Layout dataPag={seo}>
+  <div class="py-8 bg-base-100">
+    <div class="container mx-auto px-4">
+      <!-- Breadcrumb -->
+      <nav class="breadcrumbs text-sm mb-6">
+        <ul class="text-gray-400">
+          <li><a href="/" class="hover:text-primary">Inicio</a></li>
+          <li><a href="/propiedades/" class="hover:text-primary">Propiedades</a></li>
+          <li class="text-white">Casa Amplia en Las Condes</li>
+        </ul>
+      </nav>
+
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+        <!-- Main Content -->
+        <div class="lg:col-span-2 space-y-8">
+          <!-- Image Gallery -->
+          <div class="bg-base-200 rounded-xl overflow-hidden">
+          <div class="relative h-96">
+                <img
+                  src="https://images.unsplash.com/photo-1564013799919-ab600027164c?w=1200&q=80"
+                  alt="Casa Amplia en Las Condes"
+                  class="w-full h-full object-cover"
+                />
+              <div class="absolute top-4 right-4 flex gap-2">
+                <button class="btn btn-circle btn-primary btn-sm">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-heart"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+                </button>
+                <button class="btn btn-circle btn-primary btn-sm">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-share-2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" x2="15.42" y1="13.51" y2="17.49"/><line x1="15.41" x2="8.59" y1="6.51" y2="10.49"/></svg>
+                </button>
+              </div>
+            </div>
+            <!-- Thumbnails -->
+            <div class="p-4 grid grid-cols-4 gap-2">
+              <div class="h-24 rounded-lg overflow-hidden cursor-pointer border-2 border-primary">
+                <img src="https://images.unsplash.com/photo-1564013799919-ab600027164c?w=300&q=80" alt="Imagen 1" class="w-full h-full object-cover" />
+              </div>
+              <div class="h-24 rounded-lg overflow-hidden cursor-pointer border-2 border-transparent hover:border-primary transition-colors">
+                <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=300&q=80" alt="Imagen 2" class="w-full h-full object-cover" />
+              </div>
+              <div class="h-24 rounded-lg overflow-hidden cursor-pointer border-2 border-transparent hover:border-primary transition-colors">
+                <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=300&q=80" alt="Imagen 3" class="w-full h-full object-cover" />
+              </div>
+              <div class="h-24 rounded-lg overflow-hidden cursor-pointer border-2 border-transparent hover:border-primary transition-colors">
+                <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=300&q=80" alt="Imagen 4" class="w-full h-full object-cover" />
+              </div>
+            </div>
+          </div>
+
+          <!-- Property Details -->
+          <div class="bg-base-200 rounded-xl p-6 border border-base-300">
+            <div class="flex justify-between items-start mb-4">
+              <div>
+                <span class="badge badge-primary mb-2">Venta</span>
+                <h1 class="text-3xl font-bold text-white">Casa Amplia en Las Condes</h1>
+                <div class="flex items-center text-gray-400 mt-2">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-map-pin mr-1"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                  Las Condes, Santiago, Chile
+                </div>
+              </div>
+              <div class="text-right">
+                <p class="text-3xl font-bold text-primary">
+                  $850,000,000
+                </p>
+              </div>
+            </div>
+
+            <!-- Features Grid -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 py-6 border-y border-base-300">
+              <div class="text-center">
+                <div class="text-2xl font-bold text-white">4</div>
+                <div class="text-sm text-gray-400">Dormitorios</div>
+              </div>
+              <div class="text-center">
+                <div class="text-2xl font-bold text-white">3</div>
+                <div class="text-sm text-gray-400">Baños</div>
+              </div>
+              <div class="text-center">
+                <div class="text-2xl font-bold text-white">220</div>
+                <div class="text-sm text-gray-400">m² Construidos</div>
+              </div>
+              <div class="text-center">
+                <div class="text-2xl font-bold text-white">500</div>
+                <div class="text-sm text-gray-400">m² Terreno</div>
+              </div>
+            </div>
+
+            <!-- Description -->
+            <div class="py-6">
+              <h3 class="text-xl font-bold text-white mb-4">Descripción</h3>
+              <p class="text-gray-300 leading-relaxed">
+                Espaciosa casa ubicada en el corazón de Las Condes, una de las comunas más exclusivas de Santiago. Diseño moderno con acabados de primera calidad.
+                Amplios espacios, perfecta iluminación natural y jardín privado. Ideal para familias que buscan tranquilidad y comodidad.
+              </p>
+            </div>
+
+            <!-- Features -->
+            <div class="py-6 border-t border-base-300">
+              <h3 class="text-xl font-bold text-white mb-4">Características</h3>
+              <div class="grid grid-cols-2 gap-3">
+                <div class="flex items-center space-x-2">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-wifi text-primary"><path d="M12 16a2 2 0 0 1-2-2 4 4 0 0 1 4-4 4.49 4.49 0 0 1 .58-1.64"/><path d="M12 16a2 2 0 0 0 2 2 4 4 0 0 0 4-4 4.49 4.49 0 0 0-.58-1.64"/><path d="M12 16v6"/><path d="M9.5 19.5a2.5 2.5 0 0 0 5 0"/></svg>
+                  <span class="text-gray-300">Wifi</span>
+                </div>
+                <div class="flex items-center space-x-2">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-parking-square text-primary"><rect width="18" height="18" x="3" y="3" rx="2"/><rect width="6" height="6" x="9" y="9"/><rect width="6" height="6" x="13" y="9" opacity="0.5"/></svg>
+                  <span class="text-gray-300">Estacionamiento (3 autos)</span>
+                </div>
+                <div class="flex items-center space-x-2">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-swiss-army-knife text-primary"><path d="M14.5 3.5 19 2"/><path d="M12 6v5"/><path d="M3 6h17"/><path d="M20 13.5-17 15"/><path d="M12 8v9"/><path d="M3 18h18"/></svg>
+                  <span class="text-gray-300">Cuarto de lavado</span>
+                </div>
+                <div class="flex items-center space-x-2">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-tree-deciduous text-primary"><path d="M10 2v7.31"/><path d="M14 2v7.31"/><path d="M5 9a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2c.24 0 .47.03.69.1"/><path d="M12 12a4 4 0 0 0-4 4 4 4 0 0 0 4 4c0 1.85-.5 3.5-1.4 4.91L12 22l2.4-5.09A3.99 3.99 0 0 0 12 12z"/><path d="M12 12v4"/><path d="M12 16v2"/></svg>
+                  <span class="text-gray-300">Jardín</span>
+                </div>
+                <div class="flex items-center space-x-2">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-car text-primary"><path d="M14 16H9m10 0h3v-3.15a1 1 0 0 0-.84-.99L16 11l-2-7-.828-.884A2 2 0 0 0 14.17 5h-.168a2 2 0 0 0-1.88.9l-.832 5H3"/><path d="M13 8h5"/><path d="M7 8h5"/></svg>
+                  <span class="text-gray-300">Estacionamiento visitas</span>
+                </div>
+                <div class="flex items-center space-x-2">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shield text-primary"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01A7.5 7.5 0 0 1 3 12c0-4.61 3.7-8.43 8-8.92V3a1 1 0 0 1 2 0v9.08Z"/></svg>
+                  <span class="text-gray-300">Seguridad 24/7</span>
+                </div>
+                <div class="flex items-center space-x-2">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-waves text-primary"><path d="M2 12h20"/><path d="M4 9v6a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9"/><path d="M8 22v-5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v5"/><path d="M12 9V3"/><path d="M12 3a9 9 0 0 0-9 9"/><path d="M12 3a9 9 0 0 1 9 9"/></svg>
+                  <span class="text-gray-300">Piscina</span>
+                </div>
+                <div class="flex items-center space-x-2">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-snowflake text-primary"><path d="M20 17.58A5 5 0 0 0 18 8h-1.26A8 8 0 1 0 4 16.25"/><line x1="8" x2="8" y1="2" y2="10"/><line x1="8" x2="8" y1="14" y2="22"/><line x1="12" x2="12" y1="2" y2="10"/><line x1="12" x2="12" y1="14" y2="22"/><line x1="16" x2="16" y1="2" y2="10"/><line x1="16" x2="16" y1="14" y2="22"/></svg>
+                  <span class="text-gray-300">Calefacción central</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Location Map -->
+            <div class="bg-base-200 rounded-xl p-6 border border-base-300">
+              <h3 class="text-xl font-bold text-white mb-4">Ubicación</h3>
+              <div class="h-64 bg-base-300 rounded-lg flex items-center justify-center">
+                <div class="text-center">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-map text-gray-500 mx-auto mb-2"><polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"/><line x1="8" x2="8" y1="2" y2="18"/><line x1="16" x2="16" y1="6" y2="22"/></svg>
+                  <p class="text-gray-400">Mapa de ubicación</p>
+                  <p class="text-sm text-gray-500 mt-1">Las Condes, Santiago, Chile</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sidebar -->
+        <div class="space-y-6">
+          <!-- Agent Card -->
+          <div class="bg-base-200 rounded-xl p-6 border border-base-300">
+            <div class="text-center mb-4">
+              <div class="w-24 h-24 rounded-full mx-auto mb-3 bg-base-300 overflow-hidden">
+                <img
+                  src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=200&q=80"
+                  alt="Agente"
+                  class="w-full h-full object-cover"
+                />
+              </div>
+              <h3 class="text-xl font-bold text-white">María González</h3>
+              <p class="text-gray-400 text-sm">Agente Inmobiliario Senior</p>
+              <div class="flex justify-center space-x-2 mt-2">
+                <a href="https://wa.me/56912345678" class="btn btn-circle btn-primary btn-sm">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-phone"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                </a>
+                <a href="https://wa.me/56912345678" class="btn btn-circle btn-primary btn-sm">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-message-circle"><path d="m3 21 1.9-5.7a8.5 8.5 0 1 1 3.9 8.8L3 21"/><path d="M11 2h3"/><path d="M11 6h3"/><path d="M11 10h3"/></svg>
+                </a>
+              </div>
+            </div>
+            <div class="border-t border-base-300 pt-4">
+              <p class="text-sm text-gray-300 mb-4">
+                Agente especializada en propiedades de lujo en Las Condes y Vitacura.
+              </p>
+              <a href="/contacto" class="btn btn-outline btn-primary w-full">
+                Contactar Agente
+              </a>
+            </div>
+          </div>
+
+          <!-- Request Visit -->
+          <div class="bg-base-200 rounded-xl p-6 border border-base-300">
+            <h3 class="text-xl font-bold text-white mb-4">Agendar Visita</h3>
+            <form class="space-y-4">
+              <div class="form-control">
+                <input type="text" placeholder="Tu nombre" class="input input-bordered w-full bg-base-300 border-base-300 text-white" />
+              </div>
+              <div class="form-control">
+                <input type="email" placeholder="Tu email" class="input input-bordered w-full bg-base-300 border-base-300 text-white" />
+              </div>
+              <div class="form-control">
+                <input type="tel" placeholder="Tu teléfono" class="input input-bordered w-full bg-base-300 border-base-300 text-white" />
+              </div>
+              <div class="form-control">
+                <textarea class="textarea textarea-bordered h-24 bg-base-300 border-base-300 text-white" placeholder="Fecha y hora preferida"></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary w-full">
+                Solicitar Visita
+              </button>
+            </form>
+          </div>
+
+          <!-- Property Info Card -->
+          <div class="bg-base-200 rounded-xl p-6 border border-base-300">
+            <h3 class="text-xl font-bold text-white mb-4">Información</h3>
+            <ul class="space-y-3">
+              <li class="flex justify-between">
+                <span class="text-gray-400">Código propiedad</span>
+                <span class="text-white font-semibold">#CP-2024-001</span>
+              </li>
+              <li class="flex justify-between">
+                <span class="text-gray-400">Tipo</span>
+                <span class="text-white">Casa</span>
+              </li>
+              <li class="flex justify-between">
+                <span class="text-gray-400">Operación</span>
+                <span class="text-white">Venta</span>
+              </li>
+              <li class="flex justify-between">
+                <span class="text-gray-400">Superficie</span>
+                <span class="text-white">220 m²</span>
+              </li>
+              <li class="flex justify-between">
+                <span class="text-gray-400">Terreno</span>
+                <span class="text-white">500 m²</span>
+              </li>
+              <li class="flex justify-between">
+                <span class="text-gray-400">Antigüedad</span>
+                <span class="text-white">5 años</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Similar Properties -->
+      <div class="mt-16">
+        <h2 class="text-3xl font-bold text-white mb-8">Propiedades Similares</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <!-- Similar Property Cards -->
+          {
+            Array.from({ length: 3 }).map((_, i) => (
+              <div class="card bg-base-200 shadow-xl hover:shadow-2xl transition-all duration-300 border border-base-300 group">
+                <figure class="relative h-64 overflow-hidden">
+                <img
+                  src={`https://images.unsplash.com/photo-${[1600596542815, 1512917774080, 1600607687939][i]}?w=400&q=80`}
+                  alt={`Propiedad similar ${i + 1}`}
+                  class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                />
+                  <div class="absolute top-4 right-4">
+                    <span class="badge badge-primary text-white">Venta</span>
+                  </div>
+                </figure>
+                <div class="card-body">
+                  <h3 class="card-title text-white text-xl line-clamp-2">
+                    {['Casa en Vitacura', 'Departamento en Providencia', 'Casa en La Dehesa'][i]}
+                  </h3>
+                  <div class="flex items-center text-gray-400 text-sm mb-2">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-map-pin mr-1"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                    {['Vitacura, Santiago', 'Providencia, Santiago', 'Lo Barnechea, Santiago'][i]}
+                  </div>
+                  <p class="text-2xl font-bold text-primary mb-4">
+                    ${[1200000000, 650000000, 950000000][i].toLocaleString('es-CL')}
+                  </p>
+                  <div class="flex justify-between text-sm text-gray-300 border-t border-base-300 pt-4">
+                    <div class="flex items-center space-x-1">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-bed"><path d="M2 4v16"/><path d="M2 8h18a2 2 0 0 1 2 2v10"/><path d="M2 17h20"/><path d="M6 8v9"/></svg>
+                      <span>{[4, 3, 3][i]} dorm.</span>
+                    </div>
+                    <div class="flex items-center space-x-1">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-bath"><path d="M9 6c1.79-1.2 4.48-1.2 6.27 0 1.79 1.2 1.79 3.17 0 4.37C16.68 14.39 15 15.33 15 16.67v.33"/><path d="M9 6c-1.79-1.2-4.48-1.2-6.27 0C1.32 9.61 3 8.67 3 7.33V7"/><path d="M3 10h18"/><path d="M9 17c1.79 1.2 4.48 1.2 6.27 0C16.68 16.61 15 15.67 15 14.33v-.33"/><path d="M9 17c-1.79-1.2-4.48-1.2-6.27 0C1.32 13.39 3 14.33 3 15.67v.67"/><path d="M15 10h6"/></svg>
+                      <span>{[4, 2, 3][i]} baños</span>
+                    </div>
+                    <div class="flex items-center space-x-1">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-maximize"><path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3"/></svg>
+                      <span>{[300, 120, 200][i]} m²</span>
+                    </div>
+                  </div>
+                  <div class="card-actions justify-end mt-4">
+                    <a href={`/propiedades/${100 + i}`} class="btn btn-primary btn-sm">
+                      Ver Detalles
+                    </a>
+                  </div>
+                </div>
+              </div>
+            ))
+          }
+        </div>
+      </div>
+    </div>
+  </div>
+</Layout>
