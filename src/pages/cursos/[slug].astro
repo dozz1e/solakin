@@ -54,6 +54,7 @@ const seo: Seo = {
             f_termino={curso.acf.fecha_termino}
             formato={curso.acf.formato}
           />
+          <FormularioInscripcion curso={curso.name}/>
           <Plan plan={curso.acf.plan_estudios} />
           <Docentes docentes={curso.acf.profesores} />
           <ReIn requisitos={curso.acf.dirigido} incluye={curso.acf.incluye} />
@@ -65,7 +66,7 @@ const seo: Seo = {
             id={curso.id}
             fecha={curso.date_on_sale_to}
           />
-          <FormularioInscripcion curso={curso.name}/>
+
         </div>
       </div>
       <aside class="hidden lg:block top-0 sticky col-span-1">

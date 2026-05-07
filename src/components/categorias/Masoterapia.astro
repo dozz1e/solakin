@@ -14,6 +14,7 @@ const esteticos = filtro(44);
 const diplomados = filtro(32);
 const inicio = filtro(29);
 const educacionContinua = filtro(48);
+const cabezaCuello = filtro(50);
 
 const categorias = [
   {
@@ -27,6 +28,10 @@ const categorias = [
   {
     title: "Cursos de Masajes",
     cat: masajes,
+  },
+  {
+    title: "Cursos de Masaje cabeza y cuello",
+    cat: cabezaCuello,
   },
   {
     title: "Cursos de masajes deportivos",
@@ -44,6 +49,7 @@ const categorias = [
 ---
 
 <div class="lg:mb-0">
+  <section class="py-8">
   <h2 class="mt-8 mb-2 font-bold text-sky-600 text-lg lg:text-3xl uppercase">
     Diplomados en masoterapia
   </h2>
@@ -62,7 +68,9 @@ const categorias = [
       }
     </ul>
   </div>
+  </section>
 
+  <section class="py-8">
   <h2 class="mt-8 mb-2 font-bold text-sky-600 text-lg lg:text-3xl uppercase">
     Educación continua o especializaciones
   </h2>
@@ -81,7 +89,9 @@ const categorias = [
       }
     </ul>
   </div>
+  </section>
 
+  <section class="py-8">
   <h2 class="mt-8 mb-2 font-bold text-sky-600 text-lg lg:text-3xl uppercase">
     Cursos de Masajes
   </h2>
@@ -99,8 +109,24 @@ const categorias = [
         })
       }
     </ul>
+    <h3 class="text-lg font-semibold mt-4 text-sky-600 uppercase">Cursos de Masajes Cabeza y Cuello</h3>
+    <ul class="gap-4 grid grid-cols-1 lg:grid-cols-2 list">
+      {
+        cabezaCuello.map((curso) => {
+          return (
+            <Card
+              slug={curso.slug}
+              title={curso.name}
+              horas={curso.acf.horas}
+            />
+          );
+        })
+      }
+    </ul>
   </div>
+  </section>
 
+  <section class="py-8">
   <h2 class="mt-8 mb-2 font-bold text-sky-600 text-lg lg:text-3xl uppercase">
     Cursos de masajes deportivos
   </h2>
@@ -119,7 +145,9 @@ const categorias = [
       }
     </ul>
   </div>
+  </section>
 
+  <section class="py-8">
   <h2 class="mt-8 mb-2 font-bold text-sky-600 text-lg lg:text-3xl uppercase">
     Cursos de masajes estéticos
   </h2>
@@ -138,7 +166,9 @@ const categorias = [
       }
     </ul>
   </div>
+  </section>
 
+  <section class="py-8">
   <h2 class="mt-8 mb-2 font-bold text-sky-600 text-lg lg:text-3xl uppercase">
     Cursos de masajes holísticos
   </h2>
@@ -157,4 +187,5 @@ const categorias = [
       }
     </ul>
   </div>
+  </section>
 </div>
