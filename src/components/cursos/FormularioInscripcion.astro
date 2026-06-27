@@ -6,14 +6,13 @@ interface Props {
 const { curso } = Astro.props;
 ---
 
-<div class="p-8 md:p-12 backdrop-blur-sm flex flex-col items-center bg-sky-600 rounded-lg mb-5">
+<div id="formularioInscripcion" class="p-8 md:p-12 backdrop-blur-sm flex flex-col items-center bg-sky-600 rounded-lg mb-5">
     <div class="text-center mb-6 text-2xl/6 font-bold text-white">
-        Si estás listo o lista para ser un profesional del masaje, este
-        es tu momento.
+        Si estás listo o lista para iniciar, este es tu momento.
     </div>
     <div class="bg-white rounded-2xl p-6 md:p-8 text-gray-800 shadow-2xl w-full">
-        <h4 class="text-center font-black text-xl md:text-2xl mb-6 text-azul leading-tight">
-        INÍCIATE EN LA MASOTERAPIA
+        <h4 class="text-center font-black text-xl md:text-2xl mb-6 text-azul leading-tight uppercase">
+        Deja tus datos para más información
         </h4>
         <form class="space-y-4" id="form-inscripcion">
         <div>
@@ -45,6 +44,13 @@ const { curso } = Astro.props;
             </div>
             <input type="hidden" name="curso" id="curso" value={curso} />
         </div>
+        <select name="inscripcion" id="inscripcion" class="w-full bg-gray-50 border border-gray-200 rounded-xl px-4 py-4 focus:outline-none focus:border-azul transition-colors text-base">
+            <option value="" selected disabled>¿Cuándo te gustaría iniciar?</option>
+            <option value="Quiero inscribirme ahora.">Quiero inscribirme ahora.</option>
+            <option value="Quiero iniciar este mes.">Quiero iniciar este mes.</option>
+            <option value="Estoy evaluando para más adelante.">Estoy evaluando para más adelante.</option>
+            <option value="Solo quiero información.">Solo quiero información.</option>
+        </select>
         <button type="submit"
             class="w-full bg-sky-600 text-white font-black py-5 rounded-xl shadow-lg hover:shadow-azul/30 transform hover:-translate-y-1 transition-all uppercase tracking-widest mt-4 text-sm">
             QUIERO MÁS DETALLES

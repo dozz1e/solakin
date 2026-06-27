@@ -15,6 +15,7 @@ import Plan from "@components/cursos/Plan.astro";
 import ReIn from "@components/cursos/ReIn.astro";
 import Horarios from "@components/cursos/Horarios.astro";
 import FormularioInscripcion from "@components/cursos/FormularioInscripcion.astro";
+import BotonForm from "@components/cursos/BotonForm.astro";
 
 export const getStaticPaths = (() => {
   return cursos.map((curso) => ({
@@ -48,17 +49,19 @@ const seo: Seo = {
       <div class="col-span-1 lg:col-span-2">
         <div class="gap-4 grid grid-cols-1">
           <Introduccion texto={curso.description} />
-          <Info />
+          <FormularioInscripcion curso={curso.name}/>
           <Horarios
             f_inicio={curso.acf.fecha_inicio}
             f_termino={curso.acf.fecha_termino}
             formato={curso.acf.formato}
           />
-          <FormularioInscripcion curso={curso.name}/>
+          <BotonForm />
           <Plan plan={curso.acf.plan_estudios} />
+          <Info />
+          <BotonForm />
           <Docentes docentes={curso.acf.profesores} />
           <ReIn requisitos={curso.acf.dirigido} incluye={curso.acf.incluye} />
-
+          <BotonForm />
           <Video />
           <Reserva
             precio={curso.regular_price}
