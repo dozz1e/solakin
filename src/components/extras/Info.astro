@@ -1,32 +1,155 @@
 ---
 import Container from "@layouts/Container.astro";
+
+const acreditaciones = [
+  {
+    logo: "/images/banner_ng.svg",
+    logoAlt: "OTEC Cenakin",
+    logoClass: "h-12",
+    titulo: null,
+    subtitulo: "RESOLUCIÓN N°19606",
+    subtituloClass: "font-bold text-sm uppercase tracking-wide",
+  },
+  {
+    logo: "/images/nch.webp",
+    logoAlt: "NCh Icontec",
+    logoClass: "h-14 w-auto",
+    titulo: "OTEC CERTIFICADA",
+    subtitulo: "OC-CER726261",
+    subtituloClass: "text-sm text-slate-500",
+  },
+  {
+    logo: "/images/wmf.webp",
+    logoAlt: "WMF",
+    logoClass: "h-14 w-auto",
+    titulo: "MIEMBRO OFICIAL",
+    subtitulo: "Federación Mundial de Masajes WMF",
+    subtituloClass: "text-sm text-slate-500",
+  },
+];
 ---
 
 <Container>
-  <div class="py-24" id="info">
-    <h2 class="pb-10 font-bold text-6xl text-center">
+  <div class="py-16 md:py-24" id="info">
+    <h2 class="pb-8 font-bold text-5xl md:text-6xl text-center">
       Nuestras Acreditaciones
     </h2>
-    <div
-      class="flex md:flex-row flex-col md:justify-center items-center gap-8 md:gap-32"
-    >
-      <div>
-        <img
-          src="https://cenakin.cl/images/banner_bl.svg"
-          alt="Logo Cenakin 3 años acreditado"
-          class="md:w-96"
-        />
-      </div>
-      <div class="flex flex-col items-center gap-2">
-        <img src="/images/nch.webp" alt="NCH" />
-        <span class="text-center">OTEC Certificada<br />OC-CER726261</span>
-      </div>
-      <div class="flex flex-col items-center gap-2">
-        <img src="/images/wmf.webp" alt="WMF" class="w-48" />
-        <span class="text-center"
-          >Miembro Oficial Federación Mundial<br />de Masajes WMF</span
-        >
-      </div>
+
+    <!-- DESKTOP: tarjeta con divisores -->
+    <div class="hidden md:flex bg-slate-100 rounded-2xl shadow-sm border border-slate-200 divide-x divide-slate-200 overflow-hidden">
+      {acreditaciones.map((item) => (
+        <div class="flex-1 flex items-center gap-4 px-8 py-7">
+          <div class="flex-shrink-0">
+            <img src={item.logo} alt={item.logoAlt} class={item.logoClass} />
+          </div>
+          <div class="flex flex-col">
+            {item.titulo && (
+              <span class="font-bold text-sm uppercase tracking-wide text-slate-800">
+                {item.titulo}
+              </span>
+            )}
+            <span class={item.subtituloClass}>{item.subtitulo}</span>
+          </div>
+        </div>
+      ))}
     </div>
+
+    <!-- MOBILE: placeholder para mantener el padding inferior -->
+    <div class="md:hidden h-0"></div>
   </div>
 </Container>
+
+<!-- MOBILE: slider fuera del Container para evitar overflow-hidden del layout -->
+<div class="md:hidden pb-10 px-4" id="acred-slider">
+  <!-- Track con clip propio -->
+  <div class="overflow-hidden">
+    <div
+      class="flex transition-transform duration-400 ease-in-out"
+      id="acred-track"
+    >
+      {acreditaciones.map((item) => (
+        <div class="flex-shrink-0 w-full">
+          <div class="bg-slate-100 rounded-2xl border border-slate-200 shadow-sm flex items-center gap-5 px-8 py-7 mx-auto max-w-sm">
+            <div class="flex-shrink-0">
+              <img src={item.logo} alt={item.logoAlt} class={item.logoClass} />
+            </div>
+            <div class="flex flex-col">
+              {item.titulo && (
+                <span class="font-bold text-sm uppercase tracking-wide text-slate-800">
+                  {item.titulo}
+                </span>
+              )}
+              <span class={item.subtituloClass}>{item.subtitulo}</span>
+            </div>
+          </div>
+        </div>
+      ))}
+    </div>
+  </div>
+
+  <!-- Dots -->
+  <div class="flex justify-center gap-2 mt-5" id="acred-dots">
+    {acreditaciones.map((_, i) => (
+      <button
+        class={`w-2 h-2 rounded-full transition-colors ${i === 0 ? "bg-sky-600" : "bg-slate-300"}`}
+        data-index={i}
+        aria-label={`Ir a acreditación ${i + 1}`}
+      />
+    ))}
+  </div>
+</div>
+
+<script>
+  const track = document.getElementById("acred-track");
+  const dots = document.querySelectorAll("#acred-dots button");
+  let current = 0;
+  let autoTimer: ReturnType<typeof setInterval>;
+
+  function goTo(index: number) {
+    current = index;
+    (track as HTMLElement).style.transform = `translateX(-${index * 100}%)`;
+    dots.forEach((dot, i) => {
+      dot.classList.toggle("bg-sky-600", i === index);
+      dot.classList.toggle("bg-slate-300", i !== index);
+    });
+  }
+
+  function next() {
+    goTo((current + 1) % dots.length);
+  }
+
+  // Auto-slide every 3.5s
+  function startAuto() {
+    autoTimer = setInterval(next, 3500);
+  }
+
+  function resetAuto() {
+    clearInterval(autoTimer);
+    startAuto();
+  }
+
+  dots.forEach((dot) => {
+    dot.addEventListener("click", () => {
+      goTo(Number(dot.getAttribute("data-index")));
+      resetAuto();
+    });
+  });
+
+  // Touch/swipe support
+  let touchStartX = 0;
+  const slider = document.getElementById("acred-slider");
+  slider?.addEventListener("touchstart", (e) => {
+    touchStartX = (e as TouchEvent).touches[0].clientX;
+  }, { passive: true });
+  slider?.addEventListener("touchend", (e) => {
+    const diff = touchStartX - (e as TouchEvent).changedTouches[0].clientX;
+    if (Math.abs(diff) > 40) {
+      diff > 0
+        ? goTo((current + 1) % dots.length)
+        : goTo((current - 1 + dots.length) % dots.length);
+      resetAuto();
+    }
+  }, { passive: true });
+
+  startAuto();
+</script>

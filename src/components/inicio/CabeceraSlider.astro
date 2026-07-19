@@ -67,7 +67,7 @@ const images = [
 ];
 ---
 
-<div class="mt-15">
+<div class="mt-15 lg:mt-20 lg:max-w-[1440px] lg:mx-auto lg:rounded-2xl lg:overflow-hidden lg:isolate lg:shadow-2xl">
   <Swiper
     options={{
       // check options at https://swiperjs.com/swiper-api
@@ -122,6 +122,15 @@ const images = [
 
 <style>
   img {
+    width: 100%;
+    display: block;
+  }
+  .swiper-slide picture {
+    display: block;
+    width: 100%;
+  }
+  .swiper-slide a {
+    display: block;
     width: 100%;
   }
 </style>

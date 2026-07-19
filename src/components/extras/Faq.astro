@@ -42,14 +42,14 @@ const dudas = [
 <div class="bg-neutral-100 py-24" id="faq">
   <Container>
     <h2 class="text-6xl font-bold pb-10 text-center">Preguntas Frecuentes</h2>
-    <div class="grid grid-cols-1 md:grid-cols-3 gap-2">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-2">
       <div class="col-span-1">
         <div
-          class="collapse collapse-arrow rounded-md bg-base-100 border border-base-300 mb-2"
+          class="collapse collapse-arrow rounded-md bg-white border border-base-300 mb-2"
         >
           <input type="checkbox" name="my-accordion" />
           <div
-            class="collapse-title h-20 md:h-32 lg:h-20 flex items-center justify-center font-semibold bg-sky-600 text-white"
+            class="collapse-title h-20 md:h-32 lg:h-20 flex items-center justify-center font-semibold border-2 border-sky-600 rounded-md text-slate-800"
           >
             {dudas[0].pregunta}
           </div>
@@ -58,11 +58,11 @@ const dudas = [
           </div>
         </div>
         <div
-          class="collapse collapse-arrow rounded-md bg-base-100 border border-base-300"
+          class="collapse collapse-arrow rounded-md bg-white border border-base-300 mb-2"
         >
           <input type="checkbox" name="my-accordion" />
           <div
-            class="collapse-title h-20 md:h-32 lg:h-20 flex items-center justify-center font-semibold bg-sky-600 text-white"
+            class="collapse-title h-20 md:h-32 lg:h-20 flex items-center justify-center font-semibold border-2 border-sky-600 rounded-md text-slate-800"
           >
             {dudas[1].pregunta}
           </div>
@@ -70,14 +70,12 @@ const dudas = [
             <p class="pt-2">{dudas[1].respuesta}</p>
           </div>
         </div>
-      </div>
-      <div class="col-span-1">
         <div
-          class="collapse collapse-arrow rounded-md bg-base-100 border border-base-300 mb-2"
+          class="collapse collapse-arrow rounded-md bg-white border border-base-300 mb-2"
         >
           <input type="checkbox" name="my-accordion" />
           <div
-            class="collapse-title h-20 md:h-32 lg:h-20 flex items-center justify-center font-semibold bg-sky-600 text-white"
+            class="collapse-title h-20 md:h-32 lg:h-20 flex items-center justify-center font-semibold border-2 border-sky-600 rounded-md text-slate-800"
           >
             {dudas[2].pregunta}
           </div>
@@ -85,12 +83,14 @@ const dudas = [
             <p class="pt-2">{dudas[2].respuesta}</p>
           </div>
         </div>
+      </div>
+      <div class="col-span-1">
         <div
-          class="collapse collapse-arrow rounded-md bg-base-100 border border-base-300"
+          class="collapse collapse-arrow rounded-md bg-white border border-base-300 mb-2"
         >
           <input type="checkbox" name="my-accordion" />
           <div
-            class="collapse-title h-20 md:h-32 lg:h-20 flex items-center justify-center font-semibold bg-sky-600 text-white"
+            class="collapse-title h-20 md:h-32 lg:h-20 flex items-center justify-center font-semibold border-2 border-sky-600 rounded-md text-slate-800"
           >
             {dudas[3].pregunta}
           </div>
@@ -98,14 +98,12 @@ const dudas = [
             <p class="pt-2">{dudas[3].respuesta}</p>
           </div>
         </div>
-      </div>
-      <div class="col-span-1">
         <div
-          class="collapse collapse-arrow rounded-md bg-base-100 border border-base-300 mb-2"
+          class="collapse collapse-arrow rounded-md bg-white border border-base-300 mb-2"
         >
           <input type="checkbox" name="my-accordion" />
           <div
-            class="collapse-title h-20 md:h-32 lg:h-20 flex items-center justify-center font-semibold bg-sky-600 text-white"
+            class="collapse-title h-20 md:h-32 lg:h-20 flex items-center justify-center font-semibold border-2 border-sky-600 rounded-md text-slate-800"
           >
             {dudas[4].pregunta}
           </div>
@@ -114,11 +112,11 @@ const dudas = [
           </div>
         </div>
         <div
-          class="collapse collapse-arrow rounded-md bg-base-100 border border-base-300"
+          class="collapse collapse-arrow rounded-md bg-white border border-base-300"
         >
           <input type="checkbox" name="my-accordion" />
           <div
-            class="collapse-title h-20 md:h-32 lg:h-20 flex items-center justify-center font-semibold bg-sky-600 text-white"
+            class="collapse-title h-20 md:h-32 lg:h-20 flex items-center justify-center font-semibold border-2 border-sky-600 rounded-md text-slate-800"
           >
             {dudas[5].pregunta}
           </div>
@@ -130,3 +128,48 @@ const dudas = [
     </div>
   </Container>
 </div>
+
+<style is:global>
+  /* Botón redondo personalizado para el collapse del FAQ */
+  #faq .collapse-arrow > .collapse-title::after {
+    content: "" !important;
+    /* Posición fija — evita que 'top' se anime */
+    position: absolute !important;
+    top: 0 !important;
+    bottom: 0 !important;
+    margin-top: auto !important;
+    margin-bottom: auto !important;
+    inset-inline-end: 1.25rem !important;
+    /* Tamaño y forma redonda */
+    width: 2.25rem !important;
+    height: 2.25rem !important;
+    border-radius: 9999px !important;
+    /* Quitar el estilo de flecha de DaisyUI */
+    box-shadow: none !important;
+    transform-origin: center center !important;
+    transform: rotate(0deg) !important;
+    /* Fondo azul con flecha SVG blanca */
+    background-color: #0284c7 !important;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke='white' stroke-width='3'%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' d='M19.5 8.25l-7.5 7.5-7.5-7.5' /%3E%3C/svg%3E") !important;
+    background-repeat: no-repeat !important;
+    background-position: center !important;
+    background-size: 1.1rem !important;
+    display: block !important;
+    /* Solo animar rotación y color — nada más */
+    transition: transform 0.25s ease, background-color 0.2s ease !important;
+  }
+
+  /* Hover */
+  #faq .collapse-arrow > .collapse-title:hover::after {
+    background-color: #0369a1 !important;
+  }
+
+  /* Flecha girada al abrir */
+  #faq .collapse[open] > .collapse-title::after,
+  #faq .collapse-open > .collapse-title::after,
+  #faq .collapse:focus:not(.collapse-close) > .collapse-title::after,
+  #faq .collapse input[type="checkbox"]:checked ~ .collapse-title::after {
+    transform: rotate(180deg) !important;
+  }
+</style>
+
